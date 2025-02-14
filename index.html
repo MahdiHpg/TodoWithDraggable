@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>draggable Todos</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="Todos">
+        <!-- No Status -->
+        <div
+          class="noStatus column"
+          ondrop="dropHandler(event)"
+          ondragenter="dragEnterHandler(event)"
+          ondragleave="dragLeaveHandler(event)"
+          ondragover="dragOverHandler(event)"
+        >
+          <h1>بدون وضعیت</h1>
+          <button id="btnOpenModal">وظیفه جدید ➕</button>
+          <!-- <div
+            id="item0"
+            class="item"
+            draggable="true"
+            ondragstart="dragStartHandler(event)"
+          >
+            وظیفه 1
+            <i class="remove">❌</i>
+          </div> -->
+        </div>
+        <!-- not started -->
+        <div
+          class="notStarted column"
+          ondrop="dropHandler(event)"
+          ondragenter="dragEnterHandler(event)"
+          ondragleave="dragLeaveHandler(event)"
+          ondragover="dragOverHandler(event)"
+        >
+          <h1>شروع نشده</h1>
+        </div>
+        <!-- in progress -->
+        <div
+          class="inProgress column"
+          ondrop="dropHandler(event)"
+          ondragenter="dragEnterHandler(event)"
+          ondragleave="dragLeaveHandler(event)"
+          ondragover="dragOverHandler(event)"
+        >
+          <h1>در حال انجام</h1>
+        </div>
+        <!-- completed -->
+        <div
+          class="completed column"
+          ondrop="dropHandler(event)"
+          ondragenter="dragEnterHandler(event)"
+          ondragleave="dragLeaveHandler(event)"
+          ondragover="dragOverHandler(event)"
+        >
+          <h1>انجام شده</h1>
+        </div>
+      </div>
+    </div>
+    <div id="modalElem" class="modalElem">
+      <div class="modalHeader">
+        <button class="closeModal">❌</button>
+      </div>
+      <div class="modalBody">
+        <input id="inputNewTodo" type="text" placeholder="وظیفه جدید" />
+      </div>
+      <div class="modalFooter">
+        <button id="btnAddNewTodo">اضافه کن ➕</button>
+      </div>
+    </div>
+
+    <script src="script.js" async></script>
+  </body>
+</html>
